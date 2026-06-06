@@ -1,0 +1,19 @@
+# Secrets / local configuration - never commit (holds wallet creds + Turnstile secret)
+config.php
+
+# Database - contains user wallet usernames and IP hashes (PII). Never commit.
+db/*.db
+db/*.sqlite
+db/*.sqlite3
+
+# Python (create_db.py / migration bytecode cache)
+__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

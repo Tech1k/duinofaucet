@@ -1,0 +1,6 @@
+# Block all direct web access to the database directory: the SQLite file holds
+# claimer IPs, and the schema lives here too. Return 404 (not 403) so the files'
+# existence isn't confirmed. Defense-in-depth; ideally the DB lives outside the
+# webroot entirely.
+RewriteEngine On
+RewriteRule ^ - [L,R=404]
