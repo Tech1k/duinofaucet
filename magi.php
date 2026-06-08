@@ -415,14 +415,14 @@ $uniqueUsersDataJSON = json_encode($uniqueUsersPerDay);
         <meta name="theme-color" content="#c5c5c5">
         <link rel="canonical" href="https://faucet.duinocoin.com/magi" />
 
-        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="DuinoFaucet | Magi (XMG) Faucet" />
         <meta name="twitter:description" content="Get free Magi (XMG) at DuinoFaucet. Claim 0.1 XMG every 12 hours!" />
-        <meta name="twitter:image" content="https://faucet.duinocoin.com/assets/images/magi.png" />
+        <meta name="twitter:image" content="https://faucet.duinocoin.com/assets/images/og-banner.png" />
 
-        <meta property="og:image" content="https://faucet.duinocoin.com/assets/images/magi.png">
-        <meta property="og:image:width" content="200">
-        <meta property="og:image:height" content="200">
+        <meta property="og:image" content="https://faucet.duinocoin.com/assets/images/og-banner.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
         <meta property="og:description" content="Get free Magi (XMG) at DuinoFaucet. Claim 0.1 XMG every 12 hours!">
         <meta property="og:title" content="DuinoFaucet | Magi (XMG) Faucet">
         <meta property="og:site_name" content="DuinoFaucet">

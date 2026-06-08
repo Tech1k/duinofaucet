@@ -416,14 +416,14 @@ $uniqueUsersDataJSON = json_encode($uniqueUsersPerDay);
         <meta name="theme-color" content="#c5c5c5">
         <link rel="canonical" href="https://faucet.duinocoin.com/duinocoin" />
 
-        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="DuinoFaucet | Duino-Coin Faucet" />
         <meta name="twitter:description" content="Get free Duinocoins at the official Duino-Coin faucet. Claim 1 DUCO every 12 hours!" />
-        <meta name="twitter:image" content="https://faucet.duinocoin.com/assets/images/duinocoin.png" />
+        <meta name="twitter:image" content="https://faucet.duinocoin.com/assets/images/og-banner.png" />
 
-        <meta property="og:image" content="https://faucet.duinocoin.com/assets/images/duinocoin.png">
-        <meta property="og:image:width" content="200">
-        <meta property="og:image:height" content="200">
+        <meta property="og:image" content="https://faucet.duinocoin.com/assets/images/og-banner.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
         <meta property="og:description" content="Get free Duinocoins at the official Duino-Coin faucet. Claim 1 DUCO every 12 hours!">
         <meta property="og:title" content="DuinoFaucet | Duino-Coin Faucet">
         <meta property="og:site_name" content="DuinoFaucet">

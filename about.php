@@ -18,11 +18,11 @@
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="DuinoFaucet | About" />
         <meta name="twitter:description" content="The story behind DuinoFaucet and why it was created." />
-        <meta name="twitter:image" content="https://faucet.duinocoin.com/assets/images/duinofaucet-banner.png" />
+        <meta name="twitter:image" content="https://faucet.duinocoin.com/assets/images/og-banner.png" />
 
-        <meta property="og:image" content="https://faucet.duinocoin.com/assets/images/duinofaucet-banner.png">
-        <meta property="og:image:width" content="955">
-        <meta property="og:image:height" content="500">
+        <meta property="og:image" content="https://faucet.duinocoin.com/assets/images/og-banner.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
         <meta property="og:description" content="The story behind DuinoFaucet and why it was created.">
         <meta property="og:title" content="DuinoFaucet | About">
         <meta property="og:site_name" content="DuinoFaucet">
