@@ -28,8 +28,8 @@ Turnstile captcha and per-username / per-IP rate limiting.
 
 1. **Clone and configure**
    ```sh
-   git clone https://github.com/Tech1k/duinofaucet.git
-   cd duinofaucet
+   git clone https://github.com/Tech1k/faucet.duinocoin.com.git
+   cd faucet.duinocoin.com
    cp config.example.php config.php
    ```
    Edit `config.php` and set the wallet credentials, payout amounts, and your

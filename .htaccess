@@ -35,8 +35,6 @@ Redirect /terms /legal#terms
 Redirect /privacy /legal#privacy
 Redirect /cookies /legal#cookies
 
-Redirect /contact mailto:hello@tech1k.com
-
 # Strip .html/.php from direct requests only. The REDIRECT_STATUS guard keeps
 # these from firing on internal error subrequests (e.g. the 404 ErrorDocument),
 # which would otherwise turn a blocked /config.php into a 301 to /config.

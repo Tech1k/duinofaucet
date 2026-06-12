@@ -819,7 +819,7 @@ $uniqueUsersDataJSON = json_encode($uniqueUsersPerDay);
                     <a class="mr-4 is-inline-block is-size-5" id="site_link" href="https://faucet.duinocoin.com/about">
                         About
                     </a>
-                    <a class="mr-4 is-inline-block is-size-5" id="site_link" href="mailto:hello@tech1k.com">
+                    <a class="mr-4 is-inline-block is-size-5" id="site_link" href="https://faucet.duinocoin.com/contact">
                         Contact
                     </a>
                     <a class="mr-4 is-inline-block is-size-5" id="site_link" href="https://faucet.duinocoin.com/legal">
@@ -831,7 +831,7 @@ $uniqueUsersDataJSON = json_encode($uniqueUsersPerDay);
                         <source srcset="assets/images/duinofaucet-banner-light.png" media="(prefers-color-scheme: light)">
                         <img src="assets/images/duinofaucet-banner.png" style="max-width: 256px;" alt="DuinoFaucet">
                     </picture>
-                    <p id="copyright">Copyright © 2020 - 2026 <b><a href="https://tech1k.com">Tech1k</a></b> &middot; <a href="https://github.com/Tech1k/duinofaucet" target="_blank" rel="noopener">Source</a></p>
+                    <p id="copyright">Copyright © 2020 - 2026 <b><a href="https://tech1k.com">Tech1k</a></b> &middot; <a href="https://github.com/Tech1k/faucet.duinocoin.com" target="_blank" rel="noopener">Source</a></p>
                 </div>
             </div>
         </footer>
