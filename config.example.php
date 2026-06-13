@@ -10,6 +10,8 @@
 // credentials and the Turnstile secret.
 // -----------------------------------------------------------------------------
 
+date_default_timezone_set('UTC'); // store and show all timestamps in UTC
+
 // Duino-Coin (DUCO)
 $duco_payout_amount = 1;                      // Amount sent per claim
 $duco_faucet_user   = "faucet";               // Faucet wallet username

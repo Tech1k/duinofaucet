@@ -79,12 +79,12 @@
                         <div class="navbar-dropdown">
                             <a class="navbar-item" href="https://faucet.duinocoin.com/duinocoin">
                                 <span>
-                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/duinocoin.png" style="max-width: 16px;margin-right: 5px;">Duino-Coin
+                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/duinocoin.png" style="max-width: 16px;margin-right: 5px;" alt="Duino-Coin">Duino-Coin
                                 </span>
                             </a>
                             <a class="navbar-item" href="https://faucet.duinocoin.com/magi">
                                 <span>
-                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/magi.png" style="max-width: 16px;margin-right: 5px;">Magi (XMG)
+                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/magi.png" style="max-width: 16px;margin-right: 5px;" alt="Magi (XMG)">Magi (XMG)
                                 </span>
                             </a>
                         </div>

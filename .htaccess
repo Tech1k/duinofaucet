@@ -28,26 +28,26 @@ RewriteRule ^(db|migrations)/ - [L,R=404]
 RewriteRule ^(config\.php|config\.example\.php|LICENSE|README\.md|SECURITY\.md)$ - [L,R=404]
 
 # Pretty-URL redirects.
-Redirect /duinocoin/ /duinocoin
-Redirect /magi/ /magi
+RedirectMatch 301 ^/duinocoin/$ /duinocoin
+RedirectMatch 301 ^/magi/$ /magi
 
-Redirect /terms /legal#terms
-Redirect /privacy /legal#privacy
-Redirect /cookies /legal#cookies
+RedirectMatch 301 ^/terms/?$ /legal#terms
+RedirectMatch 301 ^/privacy/?$ /legal#privacy
+RedirectMatch 301 ^/cookies/?$ /legal#cookies
 
 # Strip .html/.php from direct requests only. The REDIRECT_STATUS guard keeps
 # these from firing on internal error subrequests (e.g. the 404 ErrorDocument),
 # which would otherwise turn a blocked /config.php into a 301 to /config.
 RewriteCond %{ENV:REDIRECT_STATUS} ^$
 RewriteCond %{THE_REQUEST} /([^.]+)\.html [NC]
-RewriteRule ^ /%1 [NC,L,R]
+RewriteRule ^ /%1 [NC,L,R=301]
 
 RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^ %{REQUEST_URI}.html [NC,L]
 
 RewriteCond %{ENV:REDIRECT_STATUS} ^$
 RewriteCond %{THE_REQUEST} /([^.]+)\.php [NC]
-RewriteRule ^ /%1 [NC,L,R]
+RewriteRule ^ /%1 [NC,L,R=301]
 
 RewriteCond %{REQUEST_FILENAME}.php -f
 RewriteRule ^ %{REQUEST_URI}.php [NC,L]

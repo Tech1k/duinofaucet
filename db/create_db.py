@@ -38,15 +38,6 @@ CREATE TABLE IF NOT EXISTS magi_payouts (
 );
 '''
 
-# Optional IP ban list.
-create_ban = '''
-CREATE TABLE IF NOT EXISTS pf_ban_list (
-    ip_address varchar(45) NOT NULL DEFAULT '',
-    reason varchar(150) NOT NULL DEFAULT '',
-    UNIQUE (ip_address)
-);
-'''
-
 # Lifetime stats counter, one row per coin ('DUCO', 'XMG'). Kept separate from
 # the payout rows so the retention sweep (purge.php) can prune old claims
 # without resetting "Total Sent" / "Total Payouts".
@@ -71,7 +62,7 @@ CREATE TABLE IF NOT EXISTS daily_stats (
 );
 '''
 
-for stmt in (create_duco, create_magi, create_ban, create_counters, create_daily):
+for stmt in (create_duco, create_magi, create_counters, create_daily):
     cursor.execute(stmt)
 
 # Indexes for the rate-limit lookup, which filters on (payout_address OR
@@ -91,5 +82,5 @@ for stmt in indexes:
 db.commit()
 db.close()
 
-print("Database initialized: tables duco_payouts, magi_payouts, pf_ban_list, "
+print("Database initialized: tables duco_payouts, magi_payouts, "
       "counters, daily_stats and indexes created successfully.")

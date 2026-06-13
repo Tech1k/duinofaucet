@@ -9,7 +9,7 @@
         <link rel="icon" href="https://faucet.duinocoin.com/assets/images/favicon.png" type="image/png" />
         <link rel="shortcut icon" href="https://faucet.duinocoin.com/assets/images/favicon.png" type="image/png" />
         <meta name="description" content="Here you will find our Terms and Conditions, Privacy Policy, and Cookie Policy.">
-        <meta name="keywords" content="beyond, beyond faucet, duinocoin faucet, duinocoin, duco, duco faucet, crypto faucet, duino, duino faucet">
+        <meta name="keywords" content="duinocoin faucet, duinocoin, duco, duco faucet, crypto faucet, duino, duino faucet">
         <meta name="robots" content="index, follow">
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <meta name="theme-color" content="#c5c5c5">
@@ -96,12 +96,12 @@
                         <div class="navbar-dropdown">
                             <a class="navbar-item" href="https://faucet.duinocoin.com/duinocoin">
                                 <span>
-                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/duinocoin.png" style="max-width: 16px;margin-right: 5px;">Duino-Coin
+                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/duinocoin.png" style="max-width: 16px;margin-right: 5px;" alt="Duino-Coin">Duino-Coin
                                 </span>
                             </a>
                             <a class="navbar-item" href="https://faucet.duinocoin.com/magi">
                                 <span>
-                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/magi.png" style="max-width: 16px;margin-right: 5px;">Magi (XMG)
+                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/magi.png" style="max-width: 16px;margin-right: 5px;" alt="Magi (XMG)">Magi (XMG)
                                 </span>
                             </a>
                         </div>
@@ -128,42 +128,42 @@
                     <p>Please read these Terms and Conditions ("Terms") carefully before using [faucet.duinocoin.com] (the "Site") operated by DuinoFaucet ("us," "we," or "our").</p>
                     <p>We use your Personal Information only for providing and improving the Site. By using the Site, you agree to the collection and use of information in accordance with this policy.</p>
                     <br/>
-                    <h2 id="subtitle">Access to the Site</h2>
+                    <h2 class="subtitle">Access to the Site</h2>
                     <p>The Site provides a multi-coin faucet service for developers to receive free coins. By using this service, you acknowledge that you are a developer or a user interested in the networks provided..</p>
                     <br/>
-                    <h2 id="subtitle">Coins</h2>
+                    <h2 class="subtitle">Coins</h2>
                     <p>We provide coins of multiple networks to users who submit their valid wallet address. The distribution of the coins is subject to availability, and we reserve the right to limit or deny the distribution without prior notice.</p>
                     <br/>
-                    <h2 id="subtitle">Intellectual Property</h2>
+                    <h2 class="subtitle">Intellectual Property</h2>
                     <p>The content and materials available on the Site, including but not limited to text, graphics, images, logos, and software, are the property of DuinoFaucet or its licensors and are protected by copyright, trademark, and other intellectual property laws. You may not use, reproduce, modify, or distribute the content without our written permission.</p>
                     <br/>
-                    <h2 id="subtitle">Privacy</h2>
+                    <h2 class="subtitle">Privacy</h2>
                     <p>Your use of the Site is subject to our Privacy Policy, which can be found <a href="https://faucet.duinocoin.com/privacy">here</a>. By using the Site, you consent to the collection, use, and disclosure of information as described in the Privacy Policy.</p>
                     <br/>
-                    <h2 id="subtitle">Transaction Display and Privacy Implications</h2>
+                    <h2 class="subtitle">Transaction Display and Privacy Implications</h2>
                     <p>As part of our commitment to transparency, we display the last 25 transactions from faucet claims on the Site. Please be aware that displaying transaction data could introduce privacy risks, as this information may enable third parties to associate wallet addresses with specific users, potentially leading to the de-anonymization of certain wallet addresses.</p>
                     <p>We take reasonable measures to protect user privacy. However, we cannot guarantee complete anonymity, especially in the context of public blockchains where transactions are transparent and publicly accessible.</p>
                     <br/>
-                    <h2 id="subtitle">Prohibition of bots and other means of claim automation</h2>
+                    <h2 class="subtitle">Prohibition of bots and other means of claim automation</h2>
                     <p>Users are strictly prohibited from using bots, scripts, or any automated means to make claims from the faucet. DuinoFaucet is intended for use by genuine human users only, aimed at facilitating legitimate testing and development activities. Any attempts to automate the claiming process or engage in fraudulent activities will result in immediate suspension of access to the faucet.</p>
                     <p>We value fair distribution and authentic engagement with our faucet. All users are required to manually make claims, adhering to the specified claim intervals and completing any necessary verification steps.</p>
                     <br/>
-                    <h2 id="subtitle">Data Retention</h2>
+                    <h2 class="subtitle">Data Retention</h2>
                     <p>We retain the wallet username/address you submit, and your Internet Protocol ("IP") address (stored only as a SHA-256 hash, never in raw form), for the sole purpose of monitoring and preventing abuse of the faucet. We keep this data only as long as needed for that purpose and purge older claim records automatically. We do not sell your data, and we share it only as needed to operate the faucet (Cloudflare Turnstile receives your IP for bot prevention; the coin network receives your wallet username/address to deliver your payout) or where required by law.</p>
                     <br/>
-                    <h2 id="subtitle">Data Security</h2>
+                    <h2 class="subtitle">Data Security</h2>
                     <p>The security of your Personal Information is important to us, but please be aware that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Information, we cannot guarantee its absolute security.</p>
                     <br/>
-                    <h2 id="subtitle">Cookie Disclaimer</h2>
+                    <h2 class="subtitle">Cookie Disclaimer</h2>
                     <p>By using our website, you consent to the use of cookies as described in our Privacy Policy and Cookie Policy. Cookies are small text files placed on your computer or mobile device when you visit our website. They serve a few purposes here, mainly keeping the site working and remembering your cookie choice.</p>
                     <p>You can manage cookie preferences and learn more about how we use cookies in our <a href="https://faucet.duinocoin.com/cookies">Cookie Policy</a>.</p>
                     <br/>
-                    <h2 id="subtitle">Changes to This Terms and Conditions</h2>
+                    <h2 class="subtitle">Changes to This Terms and Conditions</h2>
                     <p>These Terms and Conditions are effective as of June 6, 2026 and we reserve the right to update or change these Terms and Conditions at any time. When we do so, we will revise the "Last updated" date at the top of this page. Your continued use of our website or services after we post any modifications to these Terms of Service will constitute your acknowledgment of the modifications and your consent to abide and be bound by the modified Terms. If we make any material changes to the Terms, we will provide prominent notice on our website.</p>
-                    <h2 id="subtitle">Governing Law and Jurisdiction</h2>
+                    <h2 class="subtitle">Governing Law and Jurisdiction</h2>
                     <p>These Terms shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of laws principles. Any dispute arising out of or in connection with these Terms shall be submitted to the exclusive jurisdiction of the courts located in the United States.</p>
                     <br/>
-                    <h2 id="subtitle">Contact Us</h2>
+                    <h2 class="subtitle">Contact Us</h2>
                     <p>If you have any questions about these Terms and Conditions, please contact us <a href="mailto:hello@tech1k.com">here</a>.</p>
                     <br/>
                     <p>Thank you for using DuinoFaucet!</p>
@@ -173,18 +173,18 @@
                     <p class="title">DuinoFaucet Privacy Policy</p>
                     <h3>Last updated and effective: June 6, 2026</h3>
                     <br/>
-                    <h2 id="subtitle">Welcome to DuinoFaucet!</h2>
+                    <h2 class="subtitle">Welcome to DuinoFaucet!</h2>
                     <p>DuinoFaucet ("us," "we," or "our") operates [faucet.duinocoin.com] (the "Site"). This page informs you of our policies regarding the collection, use, and disclosure of Personal Information we receive from users of the Site.</p>
                     <p>We use your Personal Information only for providing and improving the Site. By using the Site, you agree to the collection and use of information in accordance with this policy.</p>
                     <br/>
-                    <h2 id="subtitle">Information Collection and Use</h2>
+                    <h2 class="subtitle">Information Collection and Use</h2>
                     <p>While using our Site, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to, your wallet address ("Personal Information").</p>
                     <br/>
-                    <h2 id="subtitle">Log Data and IP Address Collection</h2>
+                    <h2 class="subtitle">Log Data and IP Address Collection</h2>
                     <p>Like many site operators, we collect information that your browser sends whenever you visit our Site ("Log Data"). This Log Data may include information such as your computer's Internet Protocol ("IP") address, browser type, browser version, the pages of our Site that you visit, the time and date of your visit, the time spent on those pages, and other statistics.</p>
                     <p>During the faucet claim process we use your IP address for bot prevention and rate limiting. We do not store it in raw form; it is saved only as a SHA-256 hash.</p>
                     <br/>
-                    <h2 id="subtitle">Transaction Data</h2>
+                    <h2 class="subtitle">Transaction Data</h2>
                     <p>In addition to your wallet address and IP address, we also collect and store the following transaction data when you make a faucet claim:</p>
                     <ul>
                         <li>Transaction ID: A unique identifier associated with each transaction.</li>
@@ -194,25 +194,25 @@
                     </ul>
                     <p>This transaction data is stored securely and used solely for the purpose of monitoring and preventing abuse of the faucet system.</p>
                     <br/>
-                    <h2 id="subtitle">Use of Personal Information</h2>
+                    <h2 class="subtitle">Use of Personal Information</h2>
                     <p>We use your Personal Information, including your wallet username/address and transaction data, solely to deliver coins to your wallet and to prevent fraud and abuse. We do not sell your data. We share it only as needed to operate the faucet (Cloudflare Turnstile receives your IP address for bot prevention, and the coin network receives your wallet username/address to send your payout), or where required by law.</p>
                     <br/>
-                    <h2 id="subtitle">Cookie Disclaimer</h2>
+                    <h2 class="subtitle">Cookie Disclaimer</h2>
                     <p>By using our website, you consent to the use of cookies as described in our Privacy Policy and Cookie Policy. Cookies are small text files placed on your computer or mobile device when you visit our website. They serve a few purposes here, mainly keeping the site working and remembering your cookie choice.</p>
                     <p>You can manage cookie preferences and learn more about how we use cookies in our <a href="https://faucet.duinocoin.com/cookies">Cookie Policy</a>.</p>
                     <br/>
-                    <h2 id="subtitle">Data Retention and Security</h2>
+                    <h2 class="subtitle">Data Retention and Security</h2>
                     <p>We retain claim records (wallet username/address, transaction data, and your hashed IP) only as long as needed to prevent abuse and operate the faucet. Older records are purged automatically once they are no longer needed for rate limiting; we keep only recent activity plus the most recent transactions shown publicly on the Site. You can request deletion of your data by contacting us.</p>
                     <p>We take reasonable measures to protect user data and maintain its confidentiality. However, please be aware that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Information, we cannot guarantee its absolute security.</p>
                     <br/>
-                    <h2 id="subtitle">Changes to This Privacy Policy</h2>
+                    <h2 class="subtitle">Changes to This Privacy Policy</h2>
                     <p>This Privacy Policy is effective as of June 6, 2026 and will remain in effect except with respect to any changes in its provisions in the future, which will be in effect immediately after being posted on this page.</p>
                     <p>We reserve the right to update or change our Privacy Policy at any time, and you should check this Privacy Policy periodically. Your continued use of the Service after we post any modifications to the Privacy Policy on this page will constitute your acknowledgment of the modifications and your consent to abide and be bound by the modified Privacy Policy.</p>
                     <br/>
-                    <h2 id="subtitle">Governing Law and Jurisdiction</h2>
+                    <h2 class="subtitle">Governing Law and Jurisdiction</h2>
                     <p>These Terms shall be governed by and construed in accordance with the laws of the United States, without regard to its conflict of laws principles. Any dispute arising out of or in connection with these Terms shall be submitted to the exclusive jurisdiction of the courts located in the United States.</p>
                     <br/>
-                    <h2 id="subtitle">Contact Us</h2>
+                    <h2 class="subtitle">Contact Us</h2>
                     <p>If you have any questions about this Privacy Policy, please contact us <a href="mailto:hello@tech1k.com">here</a>.</p>
                     <br/>
                     <p>Thank you for using DuinoFaucet!</p>
@@ -222,35 +222,35 @@
                     <p class="title">DuinoFaucet Cookie Policy</p>
                     <p class="subtitle">Last updated and effective: June 6, 2026</p>
                     <br/>
-                    <h2 id="subtitle">What Are Cookies?</h2>
+                    <h2 class="subtitle">What Are Cookies?</h2>
                     <p>Cookies are small text files placed on your computer or mobile device when you visit our website. They are widely used to make websites work efficiently, provide a better user experience, and gather information about user interactions and preferences.</p>
                     <br/>
-                    <h2 id="subtitle">Types of Cookies We Use</h2>
+                    <h2 class="subtitle">Types of Cookies We Use</h2>
                     <ul>
                         <li><b>Essential Cookies:</b> Necessary for the basic functioning of the Site, including remembering your cookie choice. Without these, some parts of the site may not work correctly.</li>
                         <li><b>Security Cookies:</b> Set by Cloudflare Turnstile to tell humans apart from bots and protect the faucet from abuse.</li>
                     </ul>
                     <br/>
-                    <h2 id="subtitle">Third-Party Cookies</h2>
+                    <h2 class="subtitle">Third-Party Cookies</h2>
                     <p>In addition to our own cookies, we may also use various third-party cookies to report usage statistics and improve our website's security.</p>
                     <br/>
-                    <h2 id="subtitle">Managing Cookies</h2>
+                    <h2 class="subtitle">Managing Cookies</h2>
                     <p>Most web browsers allow you to control the use of cookies through their settings. You can usually find these settings in the "Options" or "Preferences" menu of your browser. To learn more about managing cookies, you can refer to the "Help" section of your browser.</p>
                     <br/>
-                    <h2 id="subtitle">How We Use Cookies</h2>
+                    <h2 class="subtitle">How We Use Cookies</h2>
                     <p>We use cookies only to keep the Site functioning (including remembering your cookie choice) and, through Cloudflare Turnstile, to prevent bots and abuse. We do not use cookies for advertising or cross-site tracking.</p>
                     <br/>
-                    <h2 id="subtitle">Cookie Disclaimer</h2>
+                    <h2 class="subtitle">Cookie Disclaimer</h2>
                     <p>We use cookies for the following purposes:</p>
                     <ul>
                         <li><b>Website Functionality:</b> Essential cookies that keep the site working and remember your cookie choice.</li>
                         <li><b>Website Security:</b> Cookies from Cloudflare's Turnstile service to prevent spam and other attacks on the faucet.</li>
                     </ul>
                     <br/>
-                    <h2 id="subtitle">Your Consent</h2>
+                    <h2 class="subtitle">Your Consent</h2>
                     <p>By using our website, you consent to the use of cookies as described in this Cookie Policy. You have the option to withdraw your consent or manage cookie preferences by adjusting your browser settings. However, please note that disabling certain cookies may impact the functionality and user experience of the website.</p>
                     <br/>
-                    <h2 id="subtitle">Changes to This Cookie Policy</h2>
+                    <h2 class="subtitle">Changes to This Cookie Policy</h2>
                     <p>This Cookie Policy is effective as of June 6, 2026 and will remain in effect except with respect to any changes in its provisions in the future, which will be in effect immediately after being posted on this page.</p>
                     <p>We reserve the right to update or change our Cookie Policy at any time, and you should check this page periodically. Your continued use of our website after we post any modifications to the Cookie Policy on this page will constitute your acknowledgment of the modifications and your consent to abide and be bound by the modified Cookie Policy.</p>
                     <br>

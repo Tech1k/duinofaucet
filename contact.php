@@ -9,7 +9,7 @@
         <link rel="icon" href="https://faucet.duinocoin.com/assets/images/favicon.png" type="image/png" />
         <link rel="shortcut icon" href="https://faucet.duinocoin.com/assets/images/favicon.png" type="image/png" />
         <meta name="description" content="Get in touch with Tech1k, the developer of DuinoFaucet.">
-        <meta name="keywords" content="beyond, beyond faucet, duinocoin faucet, duinocoin, duco, duco faucet, crypto faucet, duino, duino faucet">
+        <meta name="keywords" content="duinocoin faucet, duinocoin, duco, duco faucet, crypto faucet, duino, duino faucet">
         <meta name="robots" content="index, follow">
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <meta name="theme-color" content="#c5c5c5">
@@ -95,12 +95,12 @@
                         <div class="navbar-dropdown">
                             <a class="navbar-item" href="https://faucet.duinocoin.com/duinocoin">
                                 <span>
-                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/duinocoin.png" style="max-width: 16px;margin-right: 5px;">Duino-Coin
+                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/duinocoin.png" style="max-width: 16px;margin-right: 5px;" alt="Duino-Coin">Duino-Coin
                                 </span>
                             </a>
                             <a class="navbar-item" href="https://faucet.duinocoin.com/magi">
                                 <span>
-                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/magi.png" style="max-width: 16px;margin-right: 5px;">Magi (XMG)
+                                    <img class="is-rounded" src="https://faucet.duinocoin.com/assets/images/magi.png" style="max-width: 16px;margin-right: 5px;" alt="Magi (XMG)">Magi (XMG)
                                 </span>
                             </a>
                         </div>

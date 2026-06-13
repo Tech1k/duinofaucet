@@ -6,7 +6,7 @@
  * purge.php: data-retention / privacy purge. Run from cron (CLI only).
  *
  *   # daily at 04:00
- *   0 4 * * *  /usr/bin/php /var/www/faucet/purge.php >> /var/log/duinofaucet-purge.log 2>&1
+ *   0 4 * * *  /usr/bin/php /var/www/faucet/db/purge.php >> /var/log/duinofaucet-purge.log 2>&1
  *
  * Deletes old raw payout rows to minimise retained user data (wallet usernames,
  * IP hashes), while keeping the table fully functional. For each coin it keeps:
@@ -26,7 +26,7 @@ if (php_sapi_name() !== 'cli') {
     exit("This script may only be run from the command line.\n");
 }
 
-require __DIR__ . '/config.php';
+require __DIR__ . '/../config.php';
 
 // Keep at least this many days of raw rows. Must comfortably exceed the 12h
 // rate-limit window; 2 days gives margin for clock skew / long-running claims.
@@ -34,7 +34,8 @@ const RETAIN_DAYS  = 2;
 // Always keep at least this many of the most recent rows for the display table.
 const DISPLAY_ROWS = 25;
 
-$db_path = __DIR__ . '/' . $db_file;
+$db_file = $db_file ?? 'db/duinofaucet.db'; // path from config.php (web-root-relative)
+$db_path = dirname(__DIR__) . '/' . $db_file; // dirname(__DIR__) is the web root
 $db = new SQLite3($db_path);
 $db->busyTimeout(10000);
 $db->enableExceptions(true);
